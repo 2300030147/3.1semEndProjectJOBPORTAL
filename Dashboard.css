@@ -1,0 +1,83 @@
+/* Dashboard container */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  background: #f4f6fa;
+  font-family: "Inter", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #1f2937; /* dark slate */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.user-info {
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
+
+/* Sidebar Menu */
+.menu a,
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu a:hover {
+  background: #374151;
+  color: white;
+}
+
+.menu a.active {
+  background: #2563eb;
+  color: white;
+}
+
+.logout {
+  margin-top: auto;
+  color: #f87171;
+}
+
+.logout:hover {
+  background: #b91c1c;
+  color: white;
+}
+
+/* Main content area */
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background: #f9fafb;
+}
+
+/* Card style for child pages */
+.content > * {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

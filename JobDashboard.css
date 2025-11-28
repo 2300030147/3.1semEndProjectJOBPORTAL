@@ -1,0 +1,8 @@
+.dashboard-container { display:flex; min-height:100vh; font-family: Arial, sans-serif; }
+.sidebar { width:220px; background:#222831; color:#fff; padding:20px; }
+.logo { font-size:1.4rem; margin-bottom:8px; }
+.welcome { margin-bottom:16px; color:#d6d6d6; }
+.sidebar-links { display:flex; flex-direction:column; gap:10px; }
+.sidebar-links a, .logout-btn { color:#fff; text-decoration:none; padding:8px; border-radius:6px; text-align:left; background:transparent; border:none; cursor:pointer; }
+.sidebar-links a:hover, .logout-btn:hover { background:#30475e; }
+.content { flex:1; background:#f5f6f8; padding:20px; }
